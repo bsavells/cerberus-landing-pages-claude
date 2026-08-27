@@ -36,7 +36,7 @@ export default function Home() {
           </div>
 
           <div className="flex flex-col items-center gap-10">
-            <div className="flex h-20 items-center justify-center md:h-24">
+            <div className="flex h-72 items-center justify-center md:h-96">
               <Image
                 src="/company-logo.png"
                 alt="Peak Automation & Electrical"
