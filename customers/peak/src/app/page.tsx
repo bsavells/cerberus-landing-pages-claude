@@ -20,7 +20,7 @@ export default function Home() {
             <div className="flex flex-col leading-tight">
               <span className="text-sm font-semibold tracking-tight">Cerberus Watchdog</span>
               <span className="font-mono text-[10px] uppercase tracking-[0.18em] text-muted-foreground">
-                Hosted SCADA · Tradewind Controls
+                Hosted SCADA
               </span>
             </div>
           </div>
@@ -124,7 +124,7 @@ export default function Home() {
       <footer className="relative z-10 w-full border-t border-border/60">
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-3 px-6 py-6 text-center sm:flex-row sm:text-left">
           <p className="font-mono text-xs uppercase tracking-[0.18em] text-muted-foreground">
-            © 2022–{new Date().getFullYear()} ·{' '}
+            © 2022–{new Date().getFullYear()} · Powered By{' '}
             <Link
               href="https://www.tradewindcontrols.com"
               target="_blank"
@@ -132,6 +132,15 @@ export default function Home() {
               className="text-foreground/80 underline-offset-4 hover:text-primary hover:underline"
             >
               Tradewind Controls
+            </Link>
+            {' - '}
+            <Link
+              href="https://www.peak-ae.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-foreground/80 underline-offset-4 hover:text-primary hover:underline"
+            >
+              Peak Automation & Electrical
             </Link>
           </p>
           <p className="font-mono text-[10px] uppercase tracking-[0.22em] text-muted-foreground/80">
