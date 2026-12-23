@@ -6,6 +6,9 @@ import { StatusIndicator } from '@/components/status-indicator';
 const WEB_LAUNCH_URL =
   'https://cerberus.tradewindcontrols.com:8043/data/perspective/client/HighPeakEnergy';
 
+// Rebuild the page daily so the footer year stays current without a redeploy.
+export const revalidate = 86400;
+
 export default function Home() {
   return (
     <div className="relative flex min-h-dvh flex-col">
